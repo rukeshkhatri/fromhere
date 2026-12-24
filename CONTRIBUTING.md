@@ -34,3 +34,14 @@ Without a name, the script checks the whole list and prints the companies that a
 
 Write a class like the ones in `lib/fromhere/sources` and add it to the list in `lib/fromhere/source.rb`. The most useful
 thing it can do is read the application form.
+
+## Release a version
+
+Change `lib/fromhere/version.rb` and `CHANGELOG.md`, commit, then push a tag:
+
+```
+git tag v0.2.0
+git push origin main v0.2.0
+```
+
+GitHub runs the tests and publishes the gem.

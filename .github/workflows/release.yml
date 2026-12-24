@@ -1,0 +1,25 @@
+# Publishes the gem when a version tag such as v0.2.0 is pushed.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # RubyGems.org trusts this repository, so there is no API key
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "4.0"
+          bundler-cache: true
+      - run: bundle exec rake
+      - uses: rubygems/release-gem@v1
+        with:
+          owner: "259469" # the RubyGems.org account the gem belongs to
