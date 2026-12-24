@@ -1,0 +1,209 @@
+# Other names for countries, plus places people write in job posts. CAPITALS are matched as written.
+# Lines ending in "state" are parts of a country: they decide which "Paris" or "Georgia" is meant.
+US	US	country
+USA	US	country
+United States of America	US	country
+America	US	country
+The States	US	country
+CONUS	US	country
+Continental US	US	country
+Continental United States	US	country
+Contiguous United States	US	country
+UK	GB	country
+GB	GB	country
+GBR	GB	country
+Great Britain	GB	country
+Britain	GB	country
+England	GB	country
+Scotland	GB	country
+Wales	GB	country
+Northern Ireland	GB	country
+UAE	AE	country
+Emirates	AE	country
+KSA	SA	country
+Republic of Ireland	IE	country
+The Netherlands	NL	country
+Holland	NL	country
+Czech Republic	CZ	country
+Türkiye	TR	country
+Turkiye	TR	country
+Viet Nam	VN	country
+Korea	KR	country
+Republic of Korea	KR	country
+Russian Federation	RU	country
+Macedonia	MK	country
+Bosnia	BA	country
+Bosnia & Herzegovina	BA	country
+Bosnia-Herzegovina	BA	country
+Trinidad & Tobago	TT	country
+Côte d'Ivoire	CI	country
+Burma	MM	country
+Swaziland	SZ	country
+Cabo Verde	CV	country
+East Timor	TL	country
+DRC	CD	country
+Democratic Republic of the Congo	CD	country
+Democratic Republic of Congo	CD	country
+Republic of the Congo	CG	country
+The Gambia	GM	country
+The Bahamas	BS	country
+The Philippines	PH	country
+Hongkong	HK	country
+Hong Kong SAR	HK	country
+Macau	MO	country
+Lao PDR	LA	country
+Palestinian Territories	PS	country
+CAN	CA	country
+MEX	MX	country
+AUS	AU	country
+NZ	NZ	country
+PH	PH	country
+SG	SG	country
+HK	HK	country
+Deutschland	DE	country
+Österreich	AT	country
+Schweiz	CH	country
+Suisse	CH	country
+España	ES	country
+Italia	IT	country
+Brasil	BR	country
+México	MX	country
+Perú	PE	country
+Panamá	PA	country
+Polska	PL	country
+Nederland	NL	country
+België	BE	country
+Belgique	BE	country
+Danmark	DK	country
+Sverige	SE	country
+Norge	NO	country
+Suomi	FI	country
+Česko	CZ	country
+Alabama	US	state
+Alaska	US	state
+Arizona	US	state
+Arkansas	US	state
+California	US	state
+Colorado	US	state
+Connecticut	US	state
+Delaware	US	state
+District of Columbia	US	state
+Florida	US	state
+Georgia	GE,US	state
+Hawaii	US	state
+Idaho	US	state
+Illinois	US	state
+Indiana	US	state
+Iowa	US	state
+Kansas	US	state
+Kentucky	US	state
+Louisiana	US	state
+Maine	US	state
+Maryland	US	state
+Massachusetts	US	state
+Michigan	US	state
+Minnesota	US	state
+Mississippi	US	state
+Missouri	US	state
+Montana	US	state
+Nebraska	US	state
+Nevada	US	state
+New Hampshire	US	state
+New Jersey	US	state
+New Mexico	US	state
+New York	US	state
+North Carolina	US	state
+North Dakota	US	state
+Ohio	US	state
+Oklahoma	US	state
+Oregon	US	state
+Pennsylvania	US	state
+Rhode Island	US	state
+South Carolina	US	state
+South Dakota	US	state
+Tennessee	US	state
+Texas	US	state
+Utah	US	state
+Vermont	US	state
+Virginia	US	state
+Washington	US	state
+West Virginia	US	state
+Wisconsin	US	state
+Wyoming	US	state
+Alberta	CA	state
+British Columbia	CA	state
+Manitoba	CA	state
+New Brunswick	CA	state
+Newfoundland	CA	state
+Nova Scotia	CA	state
+Ontario	CA	state
+Prince Edward Island	CA	state
+Quebec	CA	state
+Saskatchewan	CA	state
+New South Wales	AU	state
+NSW	AU	state
+Queensland	AU	state
+South Australia	AU	state
+Tasmania	AU	state
+Western Australia	AU	state
+Andhra Pradesh	IN	state
+Gujarat	IN	state
+Haryana	IN	state
+Karnataka	IN	state
+Kerala	IN	state
+Madhya Pradesh	IN	state
+Maharashtra	IN	state
+Punjab	IN,PK	state
+Rajasthan	IN	state
+Tamil Nadu	IN	state
+Telangana	IN	state
+Uttar Pradesh	IN	state
+West Bengal	IN	state
+NYC	US	city
+New York City	US	city
+SF	US	city
+Bay Area	US	city
+San Francisco Bay Area	US	city
+Silicon Valley	US	city
+East Coast	US	city
+West Coast	US	city
+Washington DC	US	city
+Washington D.C.	US	city
+Valencia	ES	city
+León	ES,MX	city
+Santiago de Chile	CL	city
+CDMX	MX	city
+Ciudad de México	MX	city
+Mexico City	MX	city
+Guadalajara	MX,ES	city
+München	DE	city
+Köln	DE	city
+Wien	AT	city
+Praha	CZ	city
+Warszawa	PL	city
+Lisboa	PT	city
+Milano	IT	city
+Roma	IT	city
+Torino	IT	city
+Bruxelles	BE	city
+København	DK	city
+Kiev	UA	city
+Bangalore	IN	city
+Bombay	IN	city
+Gurgaon	IN	city
+Gurugram	IN	city
+Delhi NCR	IN	city
+Pune	IN	city
+Saigon	VN	city
+HCMC	VN	city
+Ho Chi Minh	VN	city
+Metro Manila	PH	city
+Cebu	PH	city
+Victoria	CA,AU	city
+Kathmandu Valley	NP	city
+Lalitpur	IN,NP	city
+Cadiz	ES	city
+Frankfurt	DE	city
+Cluj	RO	city
+DC	US	city
+București	RO	city

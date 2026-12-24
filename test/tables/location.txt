@@ -1,0 +1,32 @@
+# The answer for a job with nothing but this location field.
+#
+#   country=answer ... | location
+#
+# "maybe" is the answer for a field that leaves the question open.
+
+NP=yes US=yes | Remote, Global
+NP=yes | Home based - Worldwide
+NP=yes | Anywhere
+NP=maybe | Remote
+NP=yes IN=yes DE=no | Remote, APAC
+NP=no DE=yes | Remote - Germany
+NP=no DE=yes FR=no | Remote (Germany or Spain)
+US=yes CA=yes NP=no | Remote (United States | Canada)
+AU=yes SG=yes NP=no | APAC - Australia (Remote); Singapore (Remote)
+BR=yes ES=no | Remote / LatAm
+US=yes NP=no | Remote - Austin, TX
+US=yes GB=no | remote, us
+TR=maybe DE=yes | Remote, Europe
+CA=yes GB=no | Remote - London, Ontario
+NG=yes BR=yes IN=no | Remote, Europe and Americas time zones (UTC -05:00 ~ UTC+3:00)
+
+# --- Offices
+GB=no NP=no | London
+GB=no NP=no | Hybrid - London
+GB=maybe NP=no | United Kingdom
+NP=no | Kathmandu
+NP=no | Kathmandu, Nepal (on-site)
+
+# --- "Remote" next to an office
+NP=maybe GB=yes | Remote or London
+DE=yes NP=no | Hybrid in London; Remote (Germany)

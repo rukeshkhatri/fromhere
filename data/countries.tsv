@@ -1,0 +1,248 @@
+AD	Andorra	1,2	Europe/Andorra
+AE	United Arab Emirates	4	Asia/Dubai
+AF	Afghanistan	4.5	Asia/Kabul
+AG	Antigua and Barbuda	-4	America/Antigua
+AI	Anguilla	-4	America/Anguilla
+AL	Albania	1,2	Europe/Tirane
+AM	Armenia	4	Asia/Yerevan
+AO	Angola	1	Africa/Luanda
+AQ	Antarctica	-3,0,2,3,5,7,8,10,12,13	Antarctica/McMurdo,Antarctica/Casey,Antarctica/Davis,Antarctica/DumontDUrville,Antarctica/Mawson,Antarctica/Palmer,Antarctica/Rothera,Antarctica/Syowa,Antarctica/Troll,Antarctica/Vostok
+AR	Argentina	-3	America/Argentina/Buenos_Aires,America/Argentina/Cordoba,America/Argentina/Salta,America/Argentina/Jujuy,America/Argentina/Tucuman,America/Argentina/Catamarca,America/Argentina/La_Rioja,America/Argentina/San_Juan,America/Argentina/Mendoza,America/Argentina/San_Luis,America/Argentina/Rio_Gallegos,America/Argentina/Ushuaia
+AS	American Samoa	-11	Pacific/Pago_Pago
+AT	Austria	1,2	Europe/Vienna
+AU	Australia	8,8.75,9.5,10,10.5,11	Australia/Lord_Howe,Antarctica/Macquarie,Australia/Hobart,Australia/Melbourne,Australia/Sydney,Australia/Broken_Hill,Australia/Brisbane,Australia/Lindeman,Australia/Adelaide,Australia/Darwin,Australia/Perth,Australia/Eucla
+AW	Aruba	-4	America/Aruba
+AX	Aland Islands	2,3	Europe/Mariehamn
+AZ	Azerbaijan	4	Asia/Baku
+BA	Bosnia and Herzegovina	1,2	Europe/Sarajevo
+BB	Barbados	-4	America/Barbados
+BD	Bangladesh	6	Asia/Dhaka
+BE	Belgium	1,2	Europe/Brussels
+BF	Burkina Faso	0	Africa/Ouagadougou
+BG	Bulgaria	2,3	Europe/Sofia
+BH	Bahrain	3	Asia/Bahrain
+BI	Burundi	2	Africa/Bujumbura
+BJ	Benin	1	Africa/Porto-Novo
+BL	Saint Barthelemy	-4	America/St_Barthelemy
+BM	Bermuda	-4,-3	Atlantic/Bermuda
+BN	Brunei	8	Asia/Brunei
+BO	Bolivia	-4	America/La_Paz
+BQ	Bonaire, Saint Eustatius and Saba 	-4	America/Kralendijk
+BR	Brazil	-5,-4,-3,-2	America/Noronha,America/Belem,America/Fortaleza,America/Recife,America/Araguaina,America/Maceio,America/Bahia,America/Sao_Paulo,America/Campo_Grande,America/Cuiaba,America/Santarem,America/Porto_Velho,America/Boa_Vista,America/Manaus,America/Eirunepe,America/Rio_Branco
+BS	Bahamas	-5,-4	America/Nassau
+BT	Bhutan	6	Asia/Thimphu
+BW	Botswana	2	Africa/Gaborone
+BY	Belarus	3	Europe/Minsk
+BZ	Belize	-6	America/Belize
+CA	Canada	-8,-7,-6,-5,-4,-3.5,-3,-2.5	America/St_Johns,America/Halifax,America/Glace_Bay,America/Moncton,America/Goose_Bay,America/Blanc-Sablon,America/Toronto,America/Iqaluit,America/Atikokan,America/Winnipeg,America/Resolute,America/Rankin_Inlet,America/Regina,America/Swift_Current,America/Edmonton,America/Cambridge_Bay,America/Inuvik,America/Vancouver,America/Creston,America/Dawson_Creek,America/Fort_Nelson,America/Whitehorse,America/Dawson
+CC	Cocos Islands	6.5	Indian/Cocos
+CD	DR Congo	1,2	Africa/Kinshasa,Africa/Lubumbashi
+CF	Central African Republic	1	Africa/Bangui
+CG	Congo	1	Africa/Brazzaville
+CH	Switzerland	1,2	Europe/Zurich
+CI	Ivory Coast	0	Africa/Abidjan
+CK	Cook Islands	-10	Pacific/Rarotonga
+CL	Chile	-6,-5,-4,-3	America/Santiago,America/Coyhaique,America/Punta_Arenas,Pacific/Easter
+CM	Cameroon	1	Africa/Douala
+CN	China	6,8	Asia/Shanghai,Asia/Urumqi
+CO	Colombia	-5	America/Bogota
+CR	Costa Rica	-6	America/Costa_Rica
+CU	Cuba	-5,-4	America/Havana
+CV	Cape Verde	-1	Atlantic/Cape_Verde
+CW	Curacao	-4	America/Curacao
+CX	Christmas Island	7	Indian/Christmas
+CY	Cyprus	2,3	Asia/Nicosia,Asia/Famagusta
+CZ	Czechia	1,2	Europe/Prague
+DE	Germany	1,2	Europe/Berlin,Europe/Busingen
+DJ	Djibouti	3	Africa/Djibouti
+DK	Denmark	1,2	Europe/Copenhagen
+DM	Dominica	-4	America/Dominica
+DO	Dominican Republic	-4	America/Santo_Domingo
+DZ	Algeria	1	Africa/Algiers
+EC	Ecuador	-6,-5	America/Guayaquil,Pacific/Galapagos
+EE	Estonia	2,3	Europe/Tallinn
+EG	Egypt	2,3	Africa/Cairo
+EH	Western Sahara	1	Africa/El_Aaiun
+ER	Eritrea	3	Africa/Asmara
+ES	Spain	0,1,2	Europe/Madrid,Africa/Ceuta,Atlantic/Canary
+ET	Ethiopia	3	Africa/Addis_Ababa
+FI	Finland	2,3	Europe/Helsinki
+FJ	Fiji	12	Pacific/Fiji
+FK	Falkland Islands	-3	Atlantic/Stanley
+FM	Micronesia	10,11	Pacific/Chuuk,Pacific/Pohnpei,Pacific/Kosrae
+FO	Faroe Islands	0,1	Atlantic/Faroe
+FR	France	1,2	Europe/Paris
+GA	Gabon	1	Africa/Libreville
+GB	United Kingdom	0,1	Europe/London
+GD	Grenada	-4	America/Grenada
+GE	Georgia	4	Asia/Tbilisi
+GF	French Guiana	-3	America/Cayenne
+GG	Guernsey	0,1	Europe/Guernsey
+GH	Ghana	0	Africa/Accra
+GI	Gibraltar	1,2	Europe/Gibraltar
+GL	Greenland	-4,-3,-2,-1,0	America/Nuuk,America/Danmarkshavn,America/Scoresbysund,America/Thule
+GM	Gambia	0	Africa/Banjul
+GN	Guinea	0	Africa/Conakry
+GP	Guadeloupe	-4	America/Guadeloupe
+GQ	Equatorial Guinea	1	Africa/Malabo
+GR	Greece	2,3	Europe/Athens
+GS	South Georgia and the South Sandwich Islands	-2	Atlantic/South_Georgia
+GT	Guatemala	-6	America/Guatemala
+GU	Guam	10	Pacific/Guam
+GW	Guinea-Bissau	0	Africa/Bissau
+GY	Guyana	-4	America/Guyana
+HK	Hong Kong	8	Asia/Hong_Kong
+HN	Honduras	-6	America/Tegucigalpa
+HR	Croatia	1,2	Europe/Zagreb
+HT	Haiti	-5,-4	America/Port-au-Prince
+HU	Hungary	1,2	Europe/Budapest
+ID	Indonesia	7,8,9	Asia/Jakarta,Asia/Pontianak,Asia/Makassar,Asia/Jayapura
+IE	Ireland	0,1	Europe/Dublin
+IL	Israel	2,3	Asia/Jerusalem
+IM	Isle of Man	0,1	Europe/Isle_of_Man
+IN	India	5.5	Asia/Kolkata
+IO	British Indian Ocean Territory	6	Indian/Chagos
+IQ	Iraq	3	Asia/Baghdad
+IR	Iran	3.5	Asia/Tehran
+IS	Iceland	0	Atlantic/Reykjavik
+IT	Italy	1,2	Europe/Rome
+JE	Jersey	0,1	Europe/Jersey
+JM	Jamaica	-5	America/Jamaica
+JO	Jordan	3	Asia/Amman
+JP	Japan	9	Asia/Tokyo
+KE	Kenya	3	Africa/Nairobi
+KG	Kyrgyzstan	6	Asia/Bishkek
+KH	Cambodia	7	Asia/Phnom_Penh
+KI	Kiribati	12,13,14	Pacific/Tarawa,Pacific/Kanton,Pacific/Kiritimati
+KM	Comoros	3	Indian/Comoro
+KN	Saint Kitts and Nevis	-4	America/St_Kitts
+KP	North Korea	9	Asia/Pyongyang
+KR	South Korea	9	Asia/Seoul
+KW	Kuwait	3	Asia/Kuwait
+KY	Cayman Islands	-5	America/Cayman
+KZ	Kazakhstan	5	Asia/Almaty,Asia/Qyzylorda,Asia/Qostanay,Asia/Aqtobe,Asia/Aqtau,Asia/Atyrau,Asia/Oral
+LA	Laos	7	Asia/Vientiane
+LB	Lebanon	2,3	Asia/Beirut
+LC	Saint Lucia	-4	America/St_Lucia
+LI	Liechtenstein	1,2	Europe/Vaduz
+LK	Sri Lanka	5.5	Asia/Colombo
+LR	Liberia	0	Africa/Monrovia
+LS	Lesotho	2	Africa/Maseru
+LT	Lithuania	2,3	Europe/Vilnius
+LU	Luxembourg	1,2	Europe/Luxembourg
+LV	Latvia	2,3	Europe/Riga
+LY	Libya	2	Africa/Tripoli
+MA	Morocco	1	Africa/Casablanca
+MC	Monaco	1,2	Europe/Monaco
+MD	Moldova	2,3	Europe/Chisinau
+ME	Montenegro	1,2	Europe/Podgorica
+MF	Saint Martin	-4	America/Marigot
+MG	Madagascar	3	Indian/Antananarivo
+MH	Marshall Islands	12	Pacific/Majuro,Pacific/Kwajalein
+MK	North Macedonia	1,2	Europe/Skopje
+ML	Mali	0	Africa/Bamako
+MM	Myanmar	6.5	Asia/Yangon
+MN	Mongolia	7,8	Asia/Ulaanbaatar,Asia/Hovd
+MO	Macao	8	Asia/Macau
+MP	Northern Mariana Islands	10	Pacific/Saipan
+MQ	Martinique	-4	America/Martinique
+MR	Mauritania	0	Africa/Nouakchott
+MS	Montserrat	-4	America/Montserrat
+MT	Malta	1,2	Europe/Malta
+MU	Mauritius	4	Indian/Mauritius
+MV	Maldives	5	Indian/Maldives
+MW	Malawi	2	Africa/Blantyre
+MX	Mexico	-8,-7,-6,-5	America/Mexico_City,America/Cancun,America/Merida,America/Monterrey,America/Matamoros,America/Chihuahua,America/Ciudad_Juarez,America/Ojinaga,America/Mazatlan,America/Bahia_Banderas,America/Hermosillo,America/Tijuana
+MY	Malaysia	8	Asia/Kuala_Lumpur,Asia/Kuching
+MZ	Mozambique	2	Africa/Maputo
+NA	Namibia	2	Africa/Windhoek
+NC	New Caledonia	11	Pacific/Noumea
+NE	Niger	1	Africa/Niamey
+NF	Norfolk Island	11,12	Pacific/Norfolk
+NG	Nigeria	1	Africa/Lagos
+NI	Nicaragua	-6	America/Managua
+NL	Netherlands	1,2	Europe/Amsterdam
+NO	Norway	1,2	Europe/Oslo
+NP	Nepal	5.75	Asia/Kathmandu
+NR	Nauru	12	Pacific/Nauru
+NU	Niue	-11	Pacific/Niue
+NZ	New Zealand	12,12.75,13,13.75	Pacific/Auckland,Pacific/Chatham
+OM	Oman	4	Asia/Muscat
+PA	Panama	-5	America/Panama
+PE	Peru	-5	America/Lima
+PF	French Polynesia	-10,-9.5,-9	Pacific/Tahiti,Pacific/Marquesas,Pacific/Gambier
+PG	Papua New Guinea	10,11	Pacific/Port_Moresby,Pacific/Bougainville
+PH	Philippines	8	Asia/Manila
+PK	Pakistan	5	Asia/Karachi
+PL	Poland	1,2	Europe/Warsaw
+PM	Saint Pierre and Miquelon	-3,-2	America/Miquelon
+PN	Pitcairn	-8	Pacific/Pitcairn
+PR	Puerto Rico	-4	America/Puerto_Rico
+PS	Palestine	2,3	Asia/Gaza,Asia/Hebron
+PT	Portugal	-1,0,1	Europe/Lisbon,Atlantic/Madeira,Atlantic/Azores
+PW	Palau	9	Pacific/Palau
+PY	Paraguay	-3	America/Asuncion
+QA	Qatar	3	Asia/Qatar
+RE	Reunion	4	Indian/Reunion
+RO	Romania	2,3	Europe/Bucharest
+RS	Serbia	1,2	Europe/Belgrade
+RU	Russia	2,3,4,5,6,7,8,9,10,11,12	Europe/Kaliningrad,Europe/Moscow,Europe/Kirov,Europe/Volgograd,Europe/Astrakhan,Europe/Saratov,Europe/Ulyanovsk,Europe/Samara,Asia/Yekaterinburg,Asia/Omsk,Asia/Novosibirsk,Asia/Barnaul,Asia/Tomsk,Asia/Novokuznetsk,Asia/Krasnoyarsk,Asia/Irkutsk,Asia/Chita,Asia/Yakutsk,Asia/Khandyga,Asia/Vladivostok,Asia/Ust-Nera,Asia/Magadan,Asia/Sakhalin,Asia/Srednekolymsk,Asia/Kamchatka,Asia/Anadyr
+RW	Rwanda	2	Africa/Kigali
+SA	Saudi Arabia	3	Asia/Riyadh
+SB	Solomon Islands	11	Pacific/Guadalcanal
+SC	Seychelles	4	Indian/Mahe
+SD	Sudan	2	Africa/Khartoum
+SE	Sweden	1,2	Europe/Stockholm
+SG	Singapore	8	Asia/Singapore
+SH	Saint Helena	0	Atlantic/St_Helena
+SI	Slovenia	1,2	Europe/Ljubljana
+SJ	Svalbard and Jan Mayen	1,2	Arctic/Longyearbyen
+SK	Slovakia	1,2	Europe/Bratislava
+SL	Sierra Leone	0	Africa/Freetown
+SM	San Marino	1,2	Europe/San_Marino
+SN	Senegal	0	Africa/Dakar
+SO	Somalia	3	Africa/Mogadishu
+SR	Suriname	-3	America/Paramaribo
+SS	South Sudan	2	Africa/Juba
+ST	Sao Tome and Principe	0	Africa/Sao_Tome
+SV	El Salvador	-6	America/El_Salvador
+SX	Sint Maarten	-4	America/Lower_Princes
+SY	Syria	3	Asia/Damascus
+SZ	Eswatini	2	Africa/Mbabane
+TC	Turks and Caicos Islands	-5,-4	America/Grand_Turk
+TD	Chad	1	Africa/Ndjamena
+TF	French Southern Territories	5	Indian/Kerguelen
+TG	Togo	0	Africa/Lome
+TH	Thailand	7	Asia/Bangkok
+TJ	Tajikistan	5	Asia/Dushanbe
+TK	Tokelau	13	Pacific/Fakaofo
+TL	Timor-Leste	9	Asia/Dili
+TM	Turkmenistan	5	Asia/Ashgabat
+TN	Tunisia	1	Africa/Tunis
+TO	Tonga	13	Pacific/Tongatapu
+TR	Turkey	3	Europe/Istanbul
+TT	Trinidad and Tobago	-4	America/Port_of_Spain
+TV	Tuvalu	12	Pacific/Funafuti
+TW	Taiwan	8	Asia/Taipei
+TZ	Tanzania	3	Africa/Dar_es_Salaam
+UA	Ukraine	2,3	Europe/Simferopol,Europe/Kyiv
+UG	Uganda	3	Africa/Kampala
+UM	United States Minor Outlying Islands	-11,12	Pacific/Midway,Pacific/Wake
+US	United States	-10,-9,-8,-7,-6,-5,-4	America/New_York,America/Detroit,America/Kentucky/Louisville,America/Kentucky/Monticello,America/Indiana/Indianapolis,America/Indiana/Vincennes,America/Indiana/Winamac,America/Indiana/Marengo,America/Indiana/Petersburg,America/Indiana/Vevay,America/Chicago,America/Indiana/Tell_City,America/Indiana/Knox,America/Menominee,America/North_Dakota/Center,America/North_Dakota/New_Salem,America/North_Dakota/Beulah,America/Denver,America/Boise,America/Phoenix,America/Los_Angeles,America/Anchorage,America/Juneau,America/Sitka,America/Metlakatla,America/Yakutat,America/Nome,America/Adak,Pacific/Honolulu
+UY	Uruguay	-3	America/Montevideo
+UZ	Uzbekistan	5	Asia/Samarkand,Asia/Tashkent
+VA	Vatican City	1,2	Europe/Vatican
+VC	Saint Vincent and the Grenadines	-4	America/St_Vincent
+VE	Venezuela	-4	America/Caracas
+VG	British Virgin Islands	-4	America/Tortola
+VI	U.S. Virgin Islands	-4	America/St_Thomas
+VN	Vietnam	7	Asia/Ho_Chi_Minh
+VU	Vanuatu	11	Pacific/Efate
+WF	Wallis and Futuna	12	Pacific/Wallis
+WS	Samoa	13	Pacific/Apia
+XK	Kosovo	1,2	Europe/Belgrade
+YE	Yemen	3	Asia/Aden
+YT	Mayotte	3	Indian/Mayotte
+ZA	South Africa	2	Africa/Johannesburg
+ZM	Zambia	2	Africa/Lusaka
+ZW	Zimbabwe	2	Africa/Harare

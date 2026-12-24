@@ -1,0 +1,45 @@
+# Regions as job posts use them. @name includes another region.
+# The last column holds countries that only some employers count as part of the region.
+# key	names	countries	sometimes
+eu	EU, European Union	AT BE BG HR CY CZ DE DK EE ES FI FR GR HU IE IT LT LU LV MT NL PL PT RO SE SI SK	
+eea	EEA, European Economic Area	@eu IS LI NO	
+uki	UKI, UK&I, UK and Ireland, British Isles	GB IE	
+dach	DACH, D-A-CH	DE AT CH	LI
+nordics	Nordics, Nordic, Nordic countries	DK FI IS NO SE	AX FO GL
+scandinavia	Scandinavia, Scandinavian	DK NO SE	FI IS
+baltics	Baltics, Baltic, Baltic states	EE LT LV	
+benelux	Benelux	BE LU NL	
+iberia	Iberia	ES PT	AD GI
+balkans	Balkans, Western Balkans	AL BA BG HR ME MK RS XK	GR RO SI
+cee	CEE, Central and Eastern Europe, Central & Eastern Europe	BG CZ EE HR HU LT LV PL RO RS SI SK	AL BA MD ME MK UA XK
+central-europe	Central Europe, Central European	AT CH CZ DE HU LI PL SI SK	
+eastern-europe	Eastern Europe, Eastern European	BG CZ HU MD PL RO SK UA	AL BA BY EE HR LT LV ME MK RS RU SI XK
+western-europe	Western Europe, Western European	AT BE CH DE ES FR GB IE IT LI LU MC NL PT	DK FI IS NO SE
+southern-europe	Southern Europe	CY ES GR IT MT PT SM	AL BA HR ME MK RS SI TR
+northern-europe	Northern Europe	@nordics @baltics	GB IE
+europe	Europe, European, Continental Europe	@eea @balkans AD AX CH FO GB GG GI IM JE MC MD SM UA VA	AM AZ BY GE IL KZ RU TR
+gcc	GCC, Gulf	AE BH KW OM QA SA	
+middle-east	Middle East, Middle Eastern	@gcc EG IL IQ IR JO LB PS SY TR YE	CY
+north-africa	North Africa, Northern Africa	DZ EG LY MA TN	EH MR SD
+mena	MENA, Middle East and North Africa, Middle East & North Africa	@middle-east @north-africa	AF PK
+west-africa	West Africa, Western Africa	BF BJ CI CV GH GM GN GW LR ML MR NE NG SH SL SN TG	CM
+east-africa	East Africa, Eastern Africa	BI DJ ER ET KE RW SO SS TZ UG	KM MG MU MW MZ SC ZM ZW
+southern-africa	Southern Africa	BW LS NA SZ ZA	AO MG MU MW MZ ZM ZW
+sub-saharan-africa	Sub-Saharan Africa, SSA	@west-africa @east-africa @southern-africa AO CD CF CG CM GA GQ KM MG MU MW MZ RE SC SD ST TD YT ZM ZW	
+africa	Africa, African	@sub-saharan-africa @north-africa EH	
+emea	EMEA, EMEIA, Europe the Middle East and Africa	@europe @middle-east @africa AM AZ GE	AF BY KG KZ PK RU TJ TM UZ
+cis	CIS, Commonwealth of Independent States	AM AZ BY KG KZ MD RU TJ UZ	GE TM UA
+central-asia	Central Asia	KG KZ TJ TM UZ	AF MN
+south-asia	South Asia, Southern Asia, SAARC, Indian Subcontinent	BD BT IN LK MV NP PK	AF
+southeast-asia	Southeast Asia, South East Asia, South-East Asia, South-Eastern Asia, ASEAN	BN ID KH LA MM MY PH SG TH TL VN	
+east-asia	East Asia, Eastern Asia	CN HK JP KP KR MN MO TW	
+anz	ANZ, Australasia, Australia & New Zealand	AU NZ	
+oceania	Oceania	@anz AS CK FJ FM GU KI MH MP NC NF NR NU PF PG PN PW SB TK TO TV UM VU WF WS	
+apac	APAC, APJ, APJC, JAPAC, Asia Pacific, Asia-Pacific, Asia and Pacific, Asia/Pacific	@south-asia @southeast-asia @east-asia @oceania	AF KG KZ RU TJ TM UZ
+asia	Asia, Asian	@south-asia @southeast-asia @east-asia @central-asia	AE AF AM AZ BH CY GE IL IQ IR JO KW LB OM PS QA RU SA SY TR YE
+central-america	Central America, Central American	BZ CR GT HN NI PA SV	MX
+caribbean	Caribbean	AG AI AW BB BL BQ BS CU CW DM DO GD GP HT JM KN KY LC MF MQ MS PR SX TC TT VC VG VI	BM GF GY SR
+south-america	South America, South American, S. America, SAMER, S.AMER	AR BO BR CL CO EC FK GF GY PE PY SR UY VE	
+latam	LATAM, Latin America, Latin American	@south-america @central-america CU DO MX PR	@caribbean
+north-america	North America, North American, N. America, NAMER, NORAM	CA US	BM GL MX @central-america @caribbean
+americas	Americas, AMER, AMERS, The Americas, North and South America, North or South American, American time zone, American time zones, American timezone, American timezones, American region	US CA MX BM GL PM @latam @caribbean	

@@ -1,0 +1,75 @@
+plugins:
+  - rubocop-minitest
+  - rubocop-performance
+
+AllCops:
+  NewCops: enable
+  SuggestExtensions: false
+  TargetRubyVersion: 3.2
+
+Layout/LineLength:
+  Max: 160
+  Exclude:
+    - test/**/*
+  AllowedPatterns:
+    # Rules read best on one line.
+    - '^ *(?:/|LINES|IGNORE)'
+
+Metrics:
+  Exclude:
+    - test/**/*
+    - script/**/*
+
+Metrics/AbcSize:
+  Max: 35
+
+Metrics/CyclomaticComplexity:
+  Max: 16
+
+Metrics/PerceivedComplexity:
+  Max: 16
+
+Metrics/MethodLength:
+  Max: 20
+
+Metrics/ClassLength:
+  Max: 160
+
+Metrics/ModuleLength:
+  Max: 160
+
+# The hiring systems' addresses come in several shapes with the same parts.
+Lint/DuplicateBranch:
+  Enabled: false
+
+Minitest/AssertInDelta:
+  Enabled: false
+
+Minitest/MultipleAssertions:
+  Enabled: false
+
+Style/ClassAndModuleChildren:
+  Exclude:
+    - test/**/*
+
+Style/Documentation:
+  Enabled: false
+
+Style/FrozenStringLiteralComment:
+  Enabled: false
+
+Style/MutableConstant:
+  Exclude:
+    - test/**/*
+
+Style/OneClassPerFile:
+  Enabled: false
+
+Style/ParallelAssignment:
+  Enabled: false
+
+Style/PerlBackrefs:
+  Enabled: false
+
+Style/StringLiterals:
+  EnforcedStyle: double_quotes

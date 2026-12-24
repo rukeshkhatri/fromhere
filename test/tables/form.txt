@@ -1,0 +1,29 @@
+# What one required question of an application form says about a country.
+#
+#   country=answer ... | question [choice / choice / ...]
+
+US=yes NP=no | Are you legally authorized to work in the United States?
+US=yes NP=no | Do you reside in the United States? This role is only open to candidates who live in the US.
+US=yes DE=yes NP=no | Are you located in either the Americas or Europe?
+MX=yes ES=no | Are you located in Latam?
+NP=yes DE=no | Can you confirm if you are located in the APAC region?
+NP=no GB=yes | This role is fully remote, we're looking for candidates based within 2 hours of CET. Are you based within 2 hours of CET?
+FR=yes ES=yes PL=no | Are you currently based in (or willing to relocate to) France, Spain or Belgium?
+US=yes NP=no | Which U.S. state do you live in?
+US=no GB=none | We can't consider candidates living in the US. Where are you currently based?
+AU=yes NP=no | Do you currently reside in the Sydney, Australia region?
+
+# --- Lists to choose from
+DE=hint NP=no | Where are you based? [Germany / France / Spain / Portugal]
+NP=hint | Where are you based? [Germany / France / Spain / Portugal / Other]
+NP=none | How did you hear about us? [LinkedIn / Germany / France / Spain]
+NP=none | Will you require a visa to stay in your current location? [No / Yes, UK Skilled Worker / Yes, Germany Blue Card / Yes, Dutch or Netherlands permit]
+
+# --- Decides nothing
+US=hint NP=hint | Will you now or in the future require sponsorship to work in the United States?
+NP=hint | Are you currently based in a location where Acme is able to employ you?
+NP=none US=none | If you live in California, have you read our privacy notice?
+NP=none US=none | This role is onsite only if you live within 75 miles of our New York office. Is that fine for you?
+NP=none | Are you a US person?
+NP=none | Voice Prompt: Introduce yourself as a nurse based in Atlanta.
+NP=none | Are you willing to travel to the United States twice a year?

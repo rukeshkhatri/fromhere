@@ -1,0 +1,87 @@
+# What one sentence of a job post says about a country.
+#
+#   country=answer ... | sentence
+#
+# The answer is yes, no, maybe, hint (worth reading, decides nothing) or none (says nothing about where people live).
+# Found a sentence that is read wrongly? Add it here, with the company's name changed to Acme.
+
+# --- Where people must live
+US=yes DE=yes NP=no | This role is open to candidates based in the US and Europe.
+US=yes NP=no | Remote team members must live and work in the United States.
+US=yes GB=no | At this time we are only able to hire in the United States.
+SG=yes NP=no | This role is based in Singapore and you must be authorized to work in Singapore.
+US=maybe NP=no | While we hire almost anywhere in the world, we require this person to reside in Austin, TX.
+US=yes CA=yes NP=no | We hire globally, and this particular role requires you to be based in North America.
+US=yes DE=no | For this role, we need someone in North America.
+US=yes CA=yes GB=no | Location Preference - US or Canada
+JP=yes NP=no | At Acme, we work fully remotely in Japan.
+GB=yes US=no | You will be based in our London office, but we're open to distributed working within the UK.
+NL=yes SE=yes GB=yes DE=no | Remote | Hiring in the Netherlands, Sweden or UK
+NP=yes KE=yes US=yes | Location: This job is available in EMEA, APAC and the Americas.
+GB=yes MX=yes NP=no | Location: EMEA or Americas — fully remote, with the option to work from our Lisbon office.
+DE=yes FR=no | We're looking for an experienced Field Marketing Manager based in Germany.
+AR=yes MX=yes ES=no | This is a remote position; candidates from all over Latin America are welcome to apply.
+US=yes IN=no | Employment with Acme requires that employees be based in the United States.
+CA=yes US=yes NP=no | We are open to candidates in the United States or Canada for this remote role.
+US=yes NP=no | US only
+US=yes NP=no | Remote, USA
+SG=yes JP=yes NP=no | Based in Singapore, Southeast Asia, South Korea, or Japan, with working hours that overlap both your team and ours.
+NP=yes PH=yes DE=no | This role can be done from anywhere in APAC.
+
+# --- Only part of a country or a region
+US=maybe NP=no | Locations: Wisconsin, Michigan, Indiana, Ohio, Pennsylvania, New Jersey and Maryland
+BR=maybe US=yes DE=no | You can live in the United States: this role is remote in the United States, Canada, or some countries in South America.
+NP=maybe DE=yes | We are open to people based in Germany, or a similar country.
+ES=yes DE=maybe | Location: EU Remote (we can only accept applicants from Spain, Italy, Portugal, Romania and Poland)
+
+# --- Time zones
+BR=yes GB=yes IN=no | This role requires you to be based within UTC−6 to UTC+3.
+BR=yes DE=yes NP=no | Are you in a country that is within -5 / +3 UTC? You must be based within -5 / +3 UTC.
+DE=yes KE=yes NP=no | We welcome applicants who are based within 4h of UTC+1.
+US=maybe DE=yes NP=no | This role is open to candidates based in Europe or in the Eastern time zone.
+US=maybe BR=no | You must be based in the US or Canada, within the Eastern or Central time zones.
+DE=yes ZA=yes AE=yes JP=no | You must be located in European, African, or Middle Eastern timezones.
+BR=yes GB=no NP=no | This is a remote role in Americas time zones.
+ES=yes NP=no | You can work from anywhere in or close to the CET time zone (±2 hours).
+
+# --- Permits and passports
+US=yes NP=no | Applicants must be authorized to work in the United States.
+US=yes NP=no | We can only hire permanent US residents at this time.
+CA=yes US=no | This job is restricted to Canadian citizens.
+FR=yes BE=yes GB=no | You must be legally eligible to work in France, Belgium or Spain.
+
+# --- Open to everyone
+NP=yes US=yes | We have remote roles open in every time zone.
+NP=yes US=yes | This is a globally remote position.
+NP=yes | We are hiring worldwide.
+NP=yes | You can work from anywhere.
+
+# --- Closed to some
+FR=no IT=no US=none | We are unable to consider applications from candidates based in France, Italy, or Germany.
+US=hint NP=none | We are not currently considering candidates who live in California.
+US=no NP=none | We cannot hire in the United States.
+US=no NP=none | It is unlikely, though possible, that we will hire in North America this year.
+
+# --- Wishes and hours are no limits
+NP=hint US=hint | We prefer candidates in the United States.
+NP=none | Commuter Benefits (US Only)
+NP=hint | You must be available during US Eastern business hours.
+NP=none US=none | We're looking for someone who can work US hours, since most of our partners are US-based.
+NP=hint US=hint | For this role, we prefer candidates in New York City or nearby, so you can meet clients in person.
+
+# --- Says nothing about where people live
+NP=none US=none | The salary range for this role in the United States is $120,000 to $150,000.
+NP=none US=none | For US-based candidates, we offer medical, dental and vision insurance.
+NP=none US=none | Applicants for employment in the US must have valid work authorization that does not need sponsorship.
+NP=none | In compliance with federal law, all persons hired will be required to verify their eligibility to work in the United States.
+NP=none | Work from anywhere in the world for up to 6 weeks a year.
+NP=none | Acme is helping companies hire anywhere.
+NP=none | We work and hire in every region, and APAC is growing fastest.
+NP=none | We build open-source email applications, empowering people globally.
+NP=none US=none | Fully remote, backed by YC and leading Bay Area VCs
+NP=none | Fully remote or hybrid position
+NP=none | Based in San Francisco and New Hampshire, Acme is supported by General Catalyst and others.
+US=none | Employees who live within 75 miles of our Midtown NYC office are required to work onsite 1–2 days per week.
+NP=none | This role can be remote, or based in our Berlin office.
+NP=none | We ran an account-based program across Europe.
+NP=none | We are a US company with customers in Germany.
